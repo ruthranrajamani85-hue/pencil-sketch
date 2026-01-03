@@ -1,0 +1,7 @@
+{
+  "name": "RuthranSketchify - Photo to Pencil Sketch",
+  "description": "Transform your photos into professional pencil sketches using advanced Gemini AI. Fast, secure, and directly in your browser.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
